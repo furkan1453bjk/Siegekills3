@@ -1,0 +1,14 @@
+war:
+  points-per-kill: 10
+  revolt-threshold: 100
+  annex-threshold: 250
+  combat-tag-seconds: 12
+  block-minecart-kills: true
+restock:
+  chest-slots: 150
+  page-size: 45
+  steak-default-amount: 128
+  potions:
+    - speed
+    - strength
+    - fireresistance

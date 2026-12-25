@@ -1,0 +1,9 @@
+name: SiegeKills
+version: 1.0.0
+main: de.siegekills.SiegeKills
+api-version: '1.21'
+depend: [Towny]
+commands:
+  siege:
+    description: SiegeKills Hauptbefehl (Krieg, Revolte, Annektierung, Restock)
+    usage: /<command> <status|revolt|annex|restock|steak|potion> [seite|variante]
