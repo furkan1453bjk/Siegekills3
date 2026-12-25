@@ -20,7 +20,7 @@ jobs:
           cache: 'maven'
 
       - name: Build JAR with Maven
-        run: mvn -B clean package
+        run: mvn -B -e clean package
 
       - name: Upload SiegeKills.jar
         uses: actions/upload-artifact@v4
